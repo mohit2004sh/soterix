@@ -1,4 +1,4 @@
-
+import image from "next/image";
 import Link from "next/link";
 
 export default function HeaderActions() {
@@ -24,7 +24,7 @@ export default function HeaderActions() {
       <div className="flex items-center gap-7">
 
         <Link
-          href="/contact"
+          href="http://localhost:3000/research/support/contact"
           aria-label="Contact us"
           className="text-white hover:text-sky-200"
         >
