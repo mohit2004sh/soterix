@@ -63,9 +63,9 @@ export default function ResearchSection() {
           <div className="mt-6 text-center">
             <Link
               href="/research"
-              className="inline-block rounded bg-[#367FB0] px-6 py-3 text-sm font-medium text-white transition-colors hover:bg-[#245F89]"
+              className="inline-block rounded bg-[#398bce] px-6 py-3 text-sm font-medium text-white transition-colors hover:bg-[#245F89]"
             >
-              Explore Research Systems
+              See All
             </Link>
           </div>
 
@@ -94,11 +94,12 @@ export default function ResearchSection() {
         <div className="relative mx-auto min-h-[300px] w-full max-w-[380px]">
 
           <Image
-            src="/images/research-head.jpg"
+            src="/images/eeg.png"
             alt="Research neuromodulation electrode head model"
             fill
             sizes="(max-width: 768px) 100vw, 25vw"
             className="object-contain"
+
           />
 
         </div>

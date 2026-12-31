@@ -1,42 +1,29 @@
+
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
-import "./globals.css";
 import Header from "@/components/layout/Header";
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+import Footer from "@/components/layout/Footer";
+import "./globals.css";
 
 export const metadata: Metadata = {
-  title: {
-    default: "Soterix Medical",
-    template: "%s | Soterix Medical",
-  },
-  description:
-    "Explore advanced medical technologies, research systems, clinical solutions and scientific innovations.",
+  title: "Soterix Medical",
+  description: "Advanced neuromodulation and integrated brain monitoring technology.",
 };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
   return (
-    <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
-    >
-      <body className="min-h-full flex flex-col">
-
-  <Header />
-
-  <main className="flex-1">
-    {children}
-  </main>
-
-</body>
+    <html lang="en">
+      <body>
+        <Header/>
+          <main className="pt-15">
+            {children}
+          </main>
+        <Footer />
+      </body>
     </html>
   );
 }
+
